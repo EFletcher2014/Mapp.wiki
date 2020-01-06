@@ -1,1 +1,1 @@
-Welcome to the Mapp wiki!
+Mapp is an open-source Android application to map archaeological excavations, especially Phase III excavations. It allows archaeological crews to collaborate, save and edit data both online and offline, and preserve excavation data online, on multiple devices, and even on paper if desired.
